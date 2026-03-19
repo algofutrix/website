@@ -1,0 +1,13 @@
+0000000000000000000000000000000000000000 68e87d065d78eccf9a21e89e46d2c03a11401556 Dhanil Kumar <7122827+dhanilkumart@users.noreply.github.com> 1773076761 +0530	commit (initial): initial files
+68e87d065d78eccf9a21e89e46d2c03a11401556 8b5fb994157b9ae422b4e9af7a083535ce7ebd05 Dhanil Kumar <7122827+dhanilkumart@users.noreply.github.com> 1773154983 +0530	commit: contact form connected to firebase
+8b5fb994157b9ae422b4e9af7a083535ce7ebd05 f1141bbbe819c1012e8ace54cac0339a56777943 Dhanil Kumar <7122827+dhanilkumart@users.noreply.github.com> 1773155542 +0530	commit: added seo contents
+f1141bbbe819c1012e8ace54cac0339a56777943 86d1f2974019f816adaaecff23b69247e4fc06dd Dhanil Kumar <7122827+dhanilkumart@users.noreply.github.com> 1773256271 +0530	commit: added contact api
+86d1f2974019f816adaaecff23b69247e4fc06dd 18dd11d76e432dfa9bfdf858feb8b0d7b3f30811 Dhanil Kumar <7122827+dhanilkumart@users.noreply.github.com> 1773257604 +0530	commit: added missing pages
+18dd11d76e432dfa9bfdf858feb8b0d7b3f30811 29084f9e1f8546618c54365bd21468ccae46bc1f Dhanil Kumar <7122827+dhanilkumart@users.noreply.github.com> 1773260943 +0530	commit: firebase issue fix
+29084f9e1f8546618c54365bd21468ccae46bc1f 953cd9178c39a9af5e463df3b075b59c29f9bb6d Dhanil Kumar <7122827+dhanilkumart@users.noreply.github.com> 1773316858 +0530	commit: cloudflare captcha added
+953cd9178c39a9af5e463df3b075b59c29f9bb6d 5d8e23f675c8f7d32a27dd8a131798f91d8638c0 Dhanil Kumar <7122827+dhanilkumart@users.noreply.github.com> 1773317296 +0530	commit: Remove node project from repo
+5d8e23f675c8f7d32a27dd8a131798f91d8638c0 f3311d81295294d96e153a0ccae8e11d2c0310b5 Dhanil Kumar <7122827+dhanilkumart@users.noreply.github.com> 1773317330 +0530	commit: Remove service account key from repo
+0000000000000000000000000000000000000000 fe675686090f55a7a6f827545739b23ccd9db255 Dhanil Kumar <7122827+dhanilkumart@users.noreply.github.com> 1773317848 +0530	commit (initial): Clean history: remove secrets
+fe675686090f55a7a6f827545739b23ccd9db255 0000000000000000000000000000000000000000 Dhanil Kumar <7122827+dhanilkumart@users.noreply.github.com> 1773317866 +0530	Branch: renamed refs/heads/clean-main to refs/heads/main
+0000000000000000000000000000000000000000 fe675686090f55a7a6f827545739b23ccd9db255 Dhanil Kumar <7122827+dhanilkumart@users.noreply.github.com> 1773317866 +0530	Branch: renamed refs/heads/clean-main to refs/heads/main
+fe675686090f55a7a6f827545739b23ccd9db255 407b8b89322d8b9454737965a104cafa5fc74d91 Dhanil Kumar <7122827+dhanilkumart@users.noreply.github.com> 1773318298 +0530	commit: caching changed
